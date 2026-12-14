@@ -153,13 +153,4 @@ footer {
   }
 }
 
-/* <button class="button hover-efeito">Clique aqui</button>
-<div class="card hover-efeito">Conteúdo</div> */
 
-/* @media (hover: hover) and (pointer: fine) {
-  .hover-efeito:hover {
-    transform: scale(1.05);
-    transition: transform 200ms ease-in-out;
-    background-color: #f0f0f0;
-  }
-} */
